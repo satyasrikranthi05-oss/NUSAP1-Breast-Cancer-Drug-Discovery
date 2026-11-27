@@ -102,9 +102,9 @@ The computational workflow included the following stages:
 
    ### Hub-gene analysis and NUSAP1 selection
 
-    -   Total reported hub genes: **87**
-    -   Hub genes with known drug targets: **51**
-    -   Hub genes without known drug targets: **36**
+    -   Total reported hub genes: 87
+    -   Hub genes with known drug targets: 51
+    -   Hub genes without known drug targets: 36
     -   NUSAP1 was selected as the candidate gene based on its hub-gene
          recurrence and expression analysis.
 
